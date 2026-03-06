@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="
+          http://www.liquibase.org/xml/ns/dbchangelog
+          http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.24.xsd">
+
+    <!-- Master changelog that includes schema and data changelogs -->
+    <!-- Child files are in the same directory, so we just reference the filenames -->
+    <include file="001-create-inventory-table.xml" relativeToChangelogFile="true"/>
+    <include file="002-load-inventory-data.xml" relativeToChangelogFile="true"/>
+
+</databaseChangeLog>
